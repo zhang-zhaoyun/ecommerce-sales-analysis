@@ -91,7 +91,7 @@ ecommerce-sales-analysis/
 ## How to Run
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/ecommerce-sales-analysis.git
+git clone https://github.com/zhang-zhaoyun/ecommerce-sales-analysis.git
 cd ecommerce-sales-analysis
 pip install -r requirements.txt
 python src/analysis.py
